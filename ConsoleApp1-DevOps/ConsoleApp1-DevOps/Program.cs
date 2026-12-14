@@ -1,0 +1,24 @@
+﻿//Start of the DevOps Journey
+//Objective:
+// -create a simple Console Programm and add pipeline Workflows on Github later to automatically build the program on push
+
+int number1 = ReadNumber();
+int number2 = ReadNumber();
+
+Console.WriteLine("Sum = {0}", number1 + number2);
+
+
+int ReadNumber()
+{
+  Console.WriteLine("Type in a number:");
+
+  bool check = false;
+  int n = 0;
+
+  while (!check)
+  {
+    check = int.TryParse(Console.ReadLine(), out n);
+  }
+  
+  return n;
+}
