@@ -25,7 +25,6 @@ Starting the journey to become a DevOps specialist
 - **Done:** added a branch to the repo for a small method that subtracts two numbers and the according Unit Tests
     watched how the action behaves on pull request and merge; make the workflow only work on pushes on the main branch 
     and only on pull requests
-    to mark red pipelines
 - **Learned:** how to create branches and how pull requests work i also learned how
     to operate git from within rider to save desktop space and that rider has its limits integrity can only be watched over GitHub
     and the merge button is still active even though a pipeline is red as it only checks on request and after teh merge push
