@@ -16,3 +16,4 @@ jobs:
       - run: dotnet build ConsoleApp1-DevOps
       - run: dotnet test ConsoleApp1-DevOps
       
+#Test comment to check if it runs a second action
