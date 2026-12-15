@@ -38,7 +38,7 @@ public class UnitTest1
         int number1 = 1;
         int number2 = 2;
         int actual = Calculator.SubtractNumbers(number1, number2);
-        int expected = -2;
+        int expected = -1;
         Assert.Equal(expected, actual);
     }
     [Fact]
