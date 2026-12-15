@@ -8,7 +8,7 @@ public class UnitTest1
         int number1 = 1;
         int number2 = 2;
         int actual = Calculator.AddNumbers(number1, number2);
-        int expected = 3;
+        int expected = 4;
         Assert.Equal(expected, actual);
     }
 
