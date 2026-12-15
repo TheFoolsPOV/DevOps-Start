@@ -33,3 +33,11 @@ Starting the journey to become a DevOps specialist
   and after the merge the push run on main checks the result again.
 - **Still confused:** how to write the YAML for branch protection (need to read a few docs)
 - **Next:** branch protection, Linux runner and Docker
+
+# Session 4
+- **Done:** added a ruleset to the repo to protect main branch now everything should require a build check from 
+  our workflow as long as it lands on the main branch
+- **Learned:** how to untrack files on git and how to add exceptions to gitignore i also learned how to 
+  add rules to a repo to protect a branch.
+- **Still Confused:** the meaning of life
+- **Next:** Linux runner and Docker
