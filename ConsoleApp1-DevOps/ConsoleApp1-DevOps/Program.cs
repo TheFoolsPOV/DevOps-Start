@@ -10,7 +10,7 @@ Console.WriteLine("Sum = {0}", number1 + number2);
 
 int ReadNumber()
 {
-  bool check = false;
+  bool check = false
   int n = 0;
 
   while (!check)
