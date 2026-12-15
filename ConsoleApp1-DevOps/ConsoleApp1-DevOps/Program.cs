@@ -10,13 +10,12 @@ Console.WriteLine("Sum = {0}", number1 + number2);
 
 int ReadNumber()
 {
-  Console.WriteLine("Type in a number:");
-
   bool check = false;
   int n = 0;
 
   while (!check)
   {
+    Console.WriteLine("Type in a number:");
     check = int.TryParse(Console.ReadLine(), out n);
   }
   
