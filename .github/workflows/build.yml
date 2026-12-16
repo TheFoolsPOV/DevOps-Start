@@ -7,7 +7,7 @@ on:
 
 jobs: 
   build:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-dotnet@v5
@@ -16,4 +16,3 @@ jobs:
       - run: dotnet build ConsoleApp1-DevOps
       - run: dotnet test ConsoleApp1-DevOps
       
-#Test comment to check if it runs a second action
