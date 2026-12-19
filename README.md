@@ -53,7 +53,7 @@ Starting the journey to become a DevOps specialist
   to run on things like a README-only change. The workflow still starts, but the job `build` is skipped.
 - **Learned:** what path filtering is and why a normal GitHub `paths-ignore` doesn't work: the whole workflow
   is skipped, so the required check from branch protection stays pending and the PR can't be merged.
-  - The `branches` filter of a pull request looks at the branch we work in, not at the branch I work on.
+  - The `branches` filter of a pull request looks at the branch we merge in, not at the branch I work on.
     `merge_group` is only needed when merge queue is enabled.
   - A job passes a result to the next job with outputs, and the next job reads it with needs.
     A typo like `output` instead of `outputs` will get no value as they have to be the same.
