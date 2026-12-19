@@ -5,9 +5,30 @@ on:
       - main
   pull_request: 
 
-jobs: 
-  build:
+jobs:
+  check_diff:
     runs-on: ubuntu-latest
+    outputs: 
+      app: ${{ steps.filter.outputs.app }}
+      docs: ${{ steps.filter.outputs.docs }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dorny/paths-filter@v4
+        id: filter
+        with:
+          filters: |
+            docs:
+              - 'docs/**'
+              - 'README.md'
+            app:
+              - 'ConsoleApp1-DevOps/**'
+              - '.github/workflows/**'
+      
+
+  build:
+    needs: check_diff
+    runs-on: ubuntu-latest
+    if: needs.check_diff.outputs.app == 'true'
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-dotnet@v5
